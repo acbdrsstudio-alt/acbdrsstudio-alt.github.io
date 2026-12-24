@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>acbdrs studio: Uç Beyi ve Witch Run</title>
+<meta name="description" content="acbdrs studio'nun iPhone oyunları: Osmanlı strateji oyunu Uç Beyi ve cadı uçuşu Witch Run. Videolar, indirme ve destek.">
+<meta name="theme-color" content="#17101f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Uç Beyi ve Witch Run">
+<meta property="og:description" content="Osmanlı seferi ve cadı uçuşu: acbdrs studio'nun iPhone oyunları.">
+<meta property="og:image" content="https://acbdrsstudio-alt.github.io/gorsel/paylasim.jpg">
+<meta property="og:url" content="https://acbdrsstudio-alt.github.io/">
+<link rel="icon" href="gorsel/simge.png">
+<link rel="apple-touch-icon" href="gorsel/simge.png">
+<style>
+@font-face{font-family:Uc;src:url(yazi/UcBeyiBaslik.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Cadi;src:url(yazi/LilitaOne-latin.woff2) format("woff2");font-display:swap}
+@font-face{font-family:CadiX;src:url(yazi/LilitaOne-latin-ext.woff2) format("woff2");font-display:swap}
+@font-face{font-family:CadiTR;src:url(yazi/WitchTR.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+:root{--gece:#17101f;--krem:#fbeed3;--altin:#f2c566}
+body{background:var(--gece);color:var(--krem);font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.oyun{position:relative;isolation:isolate;min-height:88svh;display:flex;flex-direction:column;justify-content:space-between;gap:9rem;padding:calc(env(safe-area-inset-top) + 2.1rem) 1.35rem 1.9rem;overflow:hidden}
+.oyun>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.oyun::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,rgb(18 10 24/.62) 0,rgb(18 10 24/.12) 34%,rgb(18 10 24/0) 52%,rgb(18 10 24/.82) 84%,rgb(18 10 24/.94) 100%)}
+#uc-beyi>img{object-position:50% 40%}#witch-run>img{object-position:50% 34%}
+h1{font-weight:400;line-height:1.02;text-wrap:balance}
+#uc-beyi h1{font-family:Uc,Georgia,serif;font-size:clamp(3.1rem,15vw,5.2rem);letter-spacing:.02em;color:var(--altin);text-shadow:0 3px 0 #3a1c08,0 6px 22px rgb(0 0 0/.65)}
+#witch-run h1{font-family:CadiTR,Cadi,CadiX,system-ui,sans-serif;font-size:clamp(3.2rem,15.5vw,5.4rem);letter-spacing:.01em;color:#ffd036;text-shadow:0 4px 0 #1b0f26,0 8px 24px rgb(0 0 0/.6)}
+.kisa{font-size:1.16rem;font-weight:600;margin-top:.5rem;text-shadow:0 1px 8px rgb(0 0 0/.8);max-width:22ch;text-wrap:balance}
+.alt{display:grid;gap:.8rem;max-width:30rem;width:100%}
+.alt p{text-shadow:0 1px 6px rgb(0 0 0/.7)}
+.durum{font-size:.95rem;color:#ecd9ba}
+.dugme{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.3rem;padding:.7rem 1.1rem;border-radius:.9rem;font-family:inherit;font-size:1.08rem;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;border:0;-webkit-tap-highlight-color:transparent}
+.dugme.indir{background:var(--krem);color:#24120a}
+.dugme.video{background:rgb(20 10 24/.55);color:var(--krem);border:1.5px solid rgb(251 238 211/.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.dugme:active{transform:scale(.98)}
+:focus-visible{outline:3px solid var(--altin);outline-offset:3px}
+[hidden]{display:none!important}
+footer{padding:2rem 1.35rem calc(env(safe-area-inset-bottom) + 2.4rem);display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;align-items:center}
+footer a,footer button{display:inline-flex;align-items:center;min-height:2.75rem;color:#e9d6b6;text-decoration:underline;text-underline-offset:.22em;background:none;border:0;font:inherit;padding:0;cursor:pointer}
+footer strong{flex-basis:100%;font-weight:600}
+dialog{border:0;padding:0;margin:auto;background:#000;width:min(100vw,calc(100dvh*9/16));height:auto;max-width:none;max-height:100dvh;overflow:hidden}
+dialog::backdrop{background:rgb(8 4 12/.92)}
+dialog video{display:block;width:100%;max-height:100dvh;aspect-ratio:9/16;background:#000}
+dialog button{position:absolute;top:calc(env(safe-area-inset-top) + .7rem);right:.7rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:rgb(0 0 0/.6);color:#fff;font:400 1.5rem/1 system-ui;cursor:pointer}
+@media (min-width:52rem){main{display:grid;grid-template-columns:1fr 1fr}#witch-run>img{object-position:50% 46%}.oyun{padding:2.6rem 2.4rem 2.4rem}.oyun h1{font-size:4.6rem!important}}
+@media (prefers-reduced-motion:reduce){.dugme:active{transform:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="oyun" id="uc-beyi" data-kimlik="com.acbdrsstudio.ucbeyi">
+  <img src="gorsel/uc-beyi.jpg" width="1180" height="1440" alt="" fetchpriority="high">
+  <header>
+    <h1>Uç Beyi</h1>
+    <p class="kisa" data-en="Conquest, sieges and battles">Fetih, kuşatma ve savaş oyunu</p>
+  </header>
+  <div class="alt">
+    <p data-en="From Söğüt to Vienna: 37 cities, three rulers, one legendary slap.">Söğüt'ten Viyana'ya 37 şehir, üç hükümdar, bir de Osmanlı tokadı.</p>
+    <a class="dugme indir" hidden data-en="Download on the App Store">App Store'dan indir</a>
+    <button class="dugme video" type="button" data-video="video/ub-11-sinema-ve-oyun.mp4" data-kapak="video/ub-11-sinema-ve-oyun.kapak.jpg" data-en="Watch the video">Videoyu izle</button>
+    <p class="durum" data-en="For iPhone. The download button appears here when the App Store page opens.">iPhone için. App Store sayfası açılınca indirme düğmesi burada belirir.</p>
+  </div>
+</section>
+<section class="oyun" id="witch-run" data-kimlik="com.acbdrsstudio.witchrun">
+  <img src="gorsel/witch-run.jpg" width="1080" height="1850" alt="">
+  <header>
+    <h1>Witch Run</h1>
+    <p class="kisa" data-en="Tiny witch, 15 giant worlds">Minicik cadı, 15 dev dünya</p>
+  </header>
+  <div class="alt">
+    <p data-en="Dive through windows, ride the drain, beat 6 bosses with wild spells.">Pencereden dal, lavabodan süzül, 6 patronu süper büyülerle devir.</p>
+    <a class="dugme indir" hidden data-en="Download on the App Store">App Store'dan indir</a>
+    <button class="dugme video" type="button" data-video="video/wr-01-fragman.mp4" data-video-en="video/wr-01-fragman-en.mp4" data-kapak="video/wr-01-fragman.kapak.jpg" data-en="Watch the video">Videoyu izle</button>
+    <p class="durum" data-en="For iPhone. The download button appears here when the App Store page opens.">iPhone için. App Store sayfası açılınca indirme düğmesi burada belirir.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <strong>acbdrs studio</strong>
+  <a id="gelistirici" hidden data-en="All games on the App Store">App Store'daki bütün oyunlar</a>
+  <a href="https://www.instagram.com/acbdrs_studio/">Instagram</a>
+  <a href="destek.html" data-en="Support">Destek</a>
+  <a href="gizlilik.html" data-en="Privacy" data-href-en="privacy.html">Gizlilik</a>
+  <button type="button" id="dil" data-en="Türkçe">English</button>
+</footer>
+<dialog aria-label="Video"><video controls playsinline preload="none"></video><button type="button" aria-label="Kapat" data-aria-en="Close">✕</button></dialog>
+<script>
+(() => {
+  const $$ = (q, k = document) => [...k.querySelectorAll(q)], kok = document.documentElement;
+  // Dil: telefonun dili, ya da düğmeyle seçilen
+  for (const e of $$('[data-en]')) e.dataset.tr = e.textContent;
+  for (const e of $$('[data-href-en]')) e.dataset.hrefTr = e.getAttribute('href');
+  const dil = (d) => {
+    kok.lang = d;
+    for (const e of $$('[data-en]')) e.textContent = e.dataset[d];
+    for (const e of $$('[data-href-en]')) e.setAttribute('href', d === 'en' ? e.dataset.hrefEn : e.dataset.hrefTr);
+  };
+  let secili = null;
+  try { secili = localStorage.getItem('dil'); } catch { /* gizli pencere */ }
+  if ((secili ?? (/^(tr|az)/i.test(navigator.language || 'tr') ? 'tr' : 'en')) === 'en') dil('en');
+  document.getElementById('dil').onclick = () => { const d = kok.lang === 'tr' ? 'en' : 'tr'; dil(d); try { localStorage.setItem('dil', d); } catch { /* gizli pencere */ } };
+  // Video penceresi
+  const p = document.querySelector('dialog'), v = p.querySelector('video');
+  for (const b of $$('[data-video]')) b.onclick = () => { v.poster = b.dataset.kapak; v.src = kok.lang === 'en' && b.dataset.videoEn || b.dataset.video; p.showModal(); v.play().catch(() => {}); };
+  p.querySelector('button').onclick = () => p.close();
+  p.onclick = (e) => { if (e.target === p) p.close(); };
+  p.onclose = () => { v.pause(); v.removeAttribute('src'); v.load(); };
+  // Oyun App Store'da açılınca indirme düğmesi kendiliğinden belirir (Apple'ın herkese açık sorgusu)
+  $$('.oyun').forEach((o, i) => {
+    window['magaza' + i] = (c) => {
+      const r = c?.results?.[0]; if (!r?.trackViewUrl) return;
+      const d = o.querySelector('.indir'); d.href = r.trackViewUrl; d.hidden = false; o.querySelector('.durum').hidden = true;
+      if (r.artistViewUrl) { const g = document.getElementById('gelistirici'); g.href = r.artistViewUrl; g.hidden = false; }
+    };
+    const s = document.createElement('script'); s.async = true; s.src = `https://itunes.apple.com/lookup?bundleId=${o.dataset.kimlik}&country=tr&callback=magaza${i}`; document.body.append(s);
+  });
+})();
+</script>
+</body>
+</html>
